@@ -1,0 +1,14 @@
+server:
+  port: 8082
+
+spring:
+  application:
+    name: menu-service
+  data:
+    mongodb:
+      uri: mongodb://admin:admin@localhost:27017/menu_db?authSource=admin
+      database: menu_db
+
+logging:
+  level:
+    com.resto.menuservice: DEBUG

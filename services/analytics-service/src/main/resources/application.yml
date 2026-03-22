@@ -1,0 +1,17 @@
+server:
+  port: 8085
+
+spring:
+  application:
+    name: analytics-service
+  datasource:
+    url: jdbc:postgresql://localhost:5432/restoflow_analytics
+    username: postgres
+    password: password
+    driver-class-name: org.postgresql.Driver
+  jdbc:
+    dialect: org.hibernate.dialect.PostgreSQLDialect
+
+logging:
+  level:
+    com.resto.analyticsservice: DEBUG
